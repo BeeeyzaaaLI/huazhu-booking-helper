@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+
+# 本机浏览器登录状态（含 Cookie），不要上传
+.atour_booking_profile/
+
+# 运行后写到「下载」文件夹的报告，若复制进仓库也不要提交
+huazhu_report_*.txt
+
+# 营业执照等本地证件
+*营业执照*
